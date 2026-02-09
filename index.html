@@ -1,0 +1,105 @@
+﻿<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Marks Sheet Calculator</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+  <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+  <style>
+    .form-box { background: #f8f9fa; padding: 20px; border-radius: 10px; border: 1px solid #dee2e6; }
+    #rem { font-size: 1.2rem; }
+  </style>
+</head>
+
+<body>
+  <nav class="navbar navbar-expand-lg bg-dark navbar-dark">
+    <div class="container">
+      <a class="navbar-brand" href="#">Marksheet Calculator</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarSupportedContent">
+        <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+          <li class="nav-item"><a class="nav-link active" href="#">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="#">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <section class="work py-5">
+    <div class="container">
+      <div class="text-center mb-5">
+        <h1>Calculate Your Result</h1>
+        <p class="text-muted">Enter subject marks below (Out of 100) to generate the student report.</p>
+      </div>
+      
+      <div class="row">
+        <div class="col-md-6">
+          <div class="form-box shadow-sm">
+            <label class="fw-bold">Math Marks</label>
+            <input type="number" class="form-control mb-3 marks-input" id="mathMarks" placeholder="0-100">
+            
+            <label class="fw-bold">Urdu Marks</label>
+            <input type="number" class="form-control mb-3 marks-input" id="urdMarks" placeholder="0-100">
+            
+            <label class="fw-bold">English Marks</label>
+            <input type="number" class="form-control mb-3 marks-input" id="engMarks" placeholder="0-100">
+            
+            <label class="fw-bold">Computer Marks</label>
+            <input type="number" class="form-control mb-3 marks-input" id="computerMarks" placeholder="0-100">
+            
+            <label class="fw-bold">Physics Marks</label>
+            <input type="number" class="form-control mb-3 marks-input" id="phyMarks" placeholder="0-100">
+            
+            <button id="calculate" class="btn btn-primary btn-lg w-100 mt-2" onclick="markscalcy()">📰 Calculate Result</button>
+          </div>
+        </div>
+
+        <div class="col-md-6 mt-4 mt-md-0">
+          <div class="bg-dark p-4 rounded shadow">
+            <h3 class="text-light mb-4">Final Report</h3>
+            <div class="row g-3">
+              <div class="col-6">
+                <div class="bg-secondary bg-gradient p-3 rounded">
+                  <span class="text-dark fw-bold d-block">📓 Total</span>
+                  <h2 class="text-white fw-bold mb-0">500</h2>
+                </div>
+              </div>
+              <div class="col-6">
+                <div class="bg-primary bg-gradient p-3 rounded">
+                  <span class="text-dark fw-bold d-block">Obtained</span>
+                  <h2 class="text-white fw-bold mb-0" id="obt">0</h2>
+                </div>
+              </div>
+              <div class="col-6">
+                <div class="bg-success bg-gradient p-3 rounded">
+                  <span class="text-dark fw-bold d-block">Percentage</span>
+                  <h2 class="text-white fw-bold mb-0"><span id="perc">0</span>%</h2>
+                </div>
+              </div>
+              <div class="col-6">
+                <div class="bg-info bg-gradient p-3 rounded">
+                  <span class="text-dark fw-bold d-block">Grade</span>
+                  <h2 class="text-white fw-bold mb-0" id="grd">N.A</h2>
+                </div>
+              </div>
+              <div class="col-12">
+                <div class="bg-warning bg-gradient p-3 rounded">
+                  <span class="text-dark fw-bold d-block">Remarks</span>
+                  <h4 class="text-dark fw-bold mb-0" id="rem">Waiting for input...</h4>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="./assets/js/javascript.js"></script>
+</body>
+</html>
